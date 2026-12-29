@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081321">
+  <meta name="description" content="Bruno Trader on Telegram. Binary options signals, market analysis and live sessions without martingale.">
+  <title>Bruno Trader | Telegram Community</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      --bg: #081321;
+      --ink: #f6f8fc;
+      --accent: #79c9ff;
+      --muted: #bac9da;
+      --line: #263d55;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--bg); min-width: 0; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: radial-gradient(ellipse at 20% 0%, #163754 0%, transparent 46%), var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+    .page {
+      min-height: 100vh;
+      min-height: 100svh;
+      width: min(1120px, 100%);
+      padding: 35px 52px 24px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 24px;
+      line-height: 1.2;
+      letter-spacing: -.04em;
+      margin: 0 0 30px;
+    }
+    .brand-mark {
+      width: 41px;
+      height: 41px;
+      display: grid;
+      place-items: center;
+      flex: none;
+      border-radius: 10px;
+      background: #79c9ff;
+      color: #081321;
+      font-size: 16px;
+      font-weight: 900;
+      letter-spacing: -.04em;
+    }
+    .brand span { color: var(--accent); }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, .88fr) minmax(0,1.12fr);
+      gap: clamp(36px, 6vw, 78px);
+      align-items: center;
+    }
+    .profile {
+      min-width: 0;
+      margin: 0;
+      padding: 8px;
+      border: 1px solid #3a6888;
+      border-radius: 21px;
+      background: #101e2d;
+      box-shadow: 0 20px 54px #0005;
+    }
+    .portrait {
+      width: 100%;
+      min-width: 0;
+      border-radius: 14px;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      background: #0b1724;
+    }
+    .portrait img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      width: auto;
+      max-height: 420px;
+      object-fit: contain;
+      border-radius: 14px;
+    }
+    .intro { min-width: 0; }
+    .overline {
+      color: var(--accent);
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 750;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(35px, 4.9vw, 60px);
+      font-weight: 800;
+      letter-spacing: -.048em;
+      line-height: 1.07;
+      text-wrap: balance;
+      overflow-wrap: break-word;
+    }
+    h1 span { color: var(--accent); }
+    .description {
+      max-width: 490px;
+      margin: 20px 0 26px;
+      font-size: 17px;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+    .join {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      width: min(100%, 440px);
+      min-height: 61px;
+      padding: 16px 20px;
+      border: 1px solid #b8e4ff;
+      border-radius: 10px;
+      background: linear-gradient(115deg,#92d7ff,#6ebdff);
+      color: #0a213a;
+      text-align: center;
+      font-size: 15px;
+      font-weight: 850;
+      text-decoration: none;
+      line-height: 1.3;
+      animation: gentle-pulse 3s ease-in-out infinite;
+      transition: filter .18s;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .join:hover { filter: brightness(1.08); animation-play-state: paused; }
+    .join:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+    .join svg { width: 22px; height: 22px; flex: none; fill: currentColor; }
+    @keyframes gentle-pulse {
+      0%, 100% { box-shadow: 0 8px 25px #6ebdff26, 0 0 0 0 #6ebdff12; }
+      50% { box-shadow: 0 8px 32px #6ebdff44, 0 0 0 5px #6ebdff0a; }
+    }
+    .risk {
+      margin: 34px 0 0;
+      padding-top: 17px;
+      border-top: 1px solid var(--line);
+      color: #a7b7c9;
+      font-size: 12px;
+      line-height: 1.6;
+    }
+    @media (max-width: 760px) {
+      .page { max-width: 520px; padding: 26px 23px 22px; justify-content: flex-start; }
+      .brand { justify-content: center; font-size: 23px; margin-bottom: 22px; }
+      .brand-mark { width: 35px; height: 35px; font-size: 14px; }
+      .hero { grid-template-columns: minmax(0,1fr); gap: 23px; }
+      .profile { width: fit-content; max-width: 100%; margin: 0 auto; padding: 5px; border-radius: 16px; }
+      .portrait { border-radius: 12px; }
+      .portrait img { max-height: 205px; border-radius: 12px; }
+      .intro { text-align: center; }
+      .overline { margin-bottom: 10px; font-size: 11px; }
+      h1 { font-size: clamp(32px, 9vw, 44px); }
+      .description { font-size: 15px; margin: 15px auto 23px; line-height: 1.55; }
+      .join { width: 100%; min-height: 57px; font-size: 14px; padding-inline: 12px; }
+      .risk { text-align: center; margin-top: 24px; padding-top: 13px; font-size: 11px; }
+    }
+    @media (max-width: 360px) {
+      .page { padding-inline: 17px; }
+      .portrait img { max-height: 175px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .join { animation: none; transition: none; }
+    }
+  </style>
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1514616797550902');
+    fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
+</head>
+<body>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1514616797550902&amp;ev=PageView&amp;noscript=1" alt=""></noscript>
+  <main class="page">
+    <header class="brand">
+      <div class="brand-mark" aria-hidden="true">BT</div>
+      <div>Bruno <span>Trader</span></div>
+    </header>
+    <section class="hero" aria-label="Bruno Trader Community">
+      <figure class="profile">
+        <div class="portrait">
+          <img src="https://onlinenew1.com/wp-content/uploads/2026/10/brunofoto.jpg" alt="Bruno Trader" fetchpriority="high" decoding="async">
+        </div>
+      </figure>
+      <div class="intro">
+        <p class="overline">Binary options community</p>
+        <h1>Live trading.<br><span>Without martingale.</span></h1>
+        <p class="description">Join the Bruno Trader community and follow our signals, market analysis and live trading sessions on Telegram.</p>
+        <a class="join" id="telegram-main" href="https://t.me/+0VI7Q90vaFtkZTZh">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.8 3.4 2.9 10.7c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5 1.9 5.8c.2.6.6.6 1 .2l2.3-2.2 4.9 3.6c.9.5 1.5.2 1.7-.9l3.2-15.4c.3-1.3-.5-1.9-1.5-1.5zM8.3 13.4l11.1-7-9.2 8.3-.4 3.7z"/></svg>
+          JOIN THE FREE GROUP
+        </a>
+      </div>
+    </section>
+    <!-- Inserir aqui o aviso de risco e de idade antes de publicar. -->
+  </main>
+  <script>
+    document.getElementById('telegram-main').addEventListener('click', function () {
+      if (typeof window.fbq === 'function') {
+        window.fbq('track', 'Lead');
+      }
+    });
+  </script>
+</body>
+</html>
